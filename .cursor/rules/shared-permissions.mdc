@@ -1,0 +1,7 @@
+---
+description: Shared permissions. Mirrors .claude/rules/shared/permissions.md
+globs: **/*.tsx, **/*.ts
+alwaysApply: false
+---
+
+Read and follow [permissions.md](mdc:.claude/rules/shared/permissions.md). It is the single source for this rule; do not copy it here.

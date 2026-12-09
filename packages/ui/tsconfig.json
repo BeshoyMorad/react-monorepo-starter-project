@@ -1,0 +1,16 @@
+{
+  "extends": "../tsconfig/react.json",
+  "compilerOptions": {
+    "types": ["vite/client", "vitest/globals", "@testing-library/jest-dom"],
+    "paths": {
+      "@workspace/core/*": ["../core/src/*"],
+      "@workspace/core": ["../core/src/index.ts"],
+      "@workspace/ui/*": ["../ui/src/*"],
+      "@workspace/ui": ["../ui/src/index.ts"],
+      "@workspace/locales/*": ["../locales/src/*"],
+      "@workspace/locales": ["../locales/src/index.ts"],
+      "@/tests/*": ["./tests/*"]
+    }
+  },
+  "include": ["src/**/*", "tests/**/*"]
+}

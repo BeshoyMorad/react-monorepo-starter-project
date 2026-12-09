@@ -1,0 +1,7 @@
+---
+description: Shared API helpers. Mirrors .claude/rules/shared/api.md
+globs: **/*.ts, **/*.tsx
+alwaysApply: false
+---
+
+Read and follow [api.md](mdc:.claude/rules/shared/api.md). It is the single source for this rule; do not copy it here.

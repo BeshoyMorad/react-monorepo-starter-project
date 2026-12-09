@@ -1,0 +1,7 @@
+---
+description: Shared styling. Mirrors .claude/rules/shared/styling.md
+globs: packages/ui/src/css/**, apps/*/src/css/**, **/*.tsx
+alwaysApply: false
+---
+
+Read and follow [styling.md](mdc:.claude/rules/shared/styling.md). It is the single source for this rule; do not copy it here.

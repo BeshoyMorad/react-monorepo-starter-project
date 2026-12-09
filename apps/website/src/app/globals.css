@@ -1,0 +1,4 @@
+@import '@workspace/ui/styles';
+
+/* Tailwind scans the app's own files; `@workspace/ui/styles` adds the packages. */
+@source '../';

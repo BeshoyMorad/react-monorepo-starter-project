@@ -1,0 +1,12 @@
+{
+  "portal": "Supplier Portal",
+  "workspace": "Supplier Workspace",
+  "dashboard": "Supplier Dashboard",
+  "welcome": "Welcome to the isolated supplier domain. Active items: {count}",
+  "cards": {
+    "domain": "Domain",
+    "boundary": "Boundary",
+    "boundaryValue": "Guarded route",
+    "chunk": "Chunk"
+  }
+}

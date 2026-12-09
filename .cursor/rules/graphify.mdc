@@ -1,0 +1,6 @@
+---
+description: Graphify knowledge graph. Mirrors .claude/rules/graphify.md
+alwaysApply: true
+---
+
+Read and follow [graphify.md](mdc:.claude/rules/graphify.md). It is the single source for this rule; do not copy it here.

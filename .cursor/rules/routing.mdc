@@ -1,0 +1,7 @@
+---
+description: Routing. Mirrors .claude/rules/routing.md
+globs: apps/*/src/router/**, apps/*/src/modules/**/*.routes.tsx, apps/domain-driven/src/domains/**/*.routes.tsx, apps/website/src/app/**, apps/website/src/proxy.ts
+alwaysApply: false
+---
+
+Read and follow [routing.md](mdc:.claude/rules/routing.md). It is the single source for this rule; do not copy it here.

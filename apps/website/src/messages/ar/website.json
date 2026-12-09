@@ -1,0 +1,126 @@
+{
+  "siteName": "@workspace/website",
+  "hero": {
+    "badge": "Next.js + TanStack Query + Tailwind v4",
+    "title": "موقع React Monorepo الشامل",
+    "subtitle": "عرض SSR وSSG وISR عالي الأداء يشارك المنطق الأساسي والصلاحيات ومكوّنات الواجهة مع التطبيقات الأخرى.",
+    "ctaDashboard": "TanStack Query التفاعلي",
+    "cloneLabel": "استنسخ المشروع:"
+  },
+  "stats": {
+    "packages": "حزم أساسية مشتركة",
+    "apps": "تطبيقات SPA والمستأجرون",
+    "ssr": "أداء SSR",
+    "types": "تغطية الأنواع",
+    "typesValue": "صارمة"
+  },
+  "features": {
+    "title": "أبرز ملامح البنية",
+    "subtitle": "مبني على أفضل ممارسات المؤسسات",
+    "ssr": {
+      "title": "عرض هجين",
+      "description": "SSR ديناميكي وSSG عند البناء وتخزين ISR بنمط stale-while-revalidate."
+    },
+    "hydration": {
+      "title": "ترطيب SSR بلا شلال طلبات",
+      "description": "جلب مسبق بـ TanStack Query على الخادم ثم ترطيب سلس في المتصفح بلا طلبات مكررة."
+    },
+    "permissions": {
+      "title": "حرّاس مستقلون عن الإطار",
+      "description": "محرك صلاحيات مشترك يشغّل حرّاس الخادم في Next.js ومحمّلات React Router."
+    }
+  },
+  "dashboard": {
+    "title": "TanStack Query",
+    "subtitle": "خيارات استعلام مشتركة مع ترطيب SSR بلا شلال طلبات.",
+    "loading": "جارٍ التحميل",
+    "hydrated": "مُرطَّب من SSR",
+    "refetching": "جارٍ إعادة الجلب...",
+    "refetch": "إعادة جلب الاستعلام",
+    "tabs": {
+      "profile": "ملف المستخدم",
+      "activity": "سجل النشاط",
+      "permissions": "الصلاحيات"
+    },
+    "resultTitle": "نتيجة TanStack Query المرطّبة من SSR",
+    "field": "الحقل",
+    "value": "القيمة",
+    "id": "المعرّف",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "user": "المستخدم رقم {id}",
+    "howTitle": "كيف يعمل ترطيب SSR هنا",
+    "how": {
+      "factory": "مصنع مشترك: <code>userQueryOptions(id)</code> يبني الاستعلام على الخادم وفي المتصفح.",
+      "client": "عميل لكل طلب: مكوّن الخادم ينشئ QueryClient جديدًا لكل طلب.",
+      "dehydration": "التجفيف: يُسلسل <code>HydrationBoundary</code> ذاكرة الاستعلام المجلوبة مسبقًا داخل HTML.",
+      "hydration": "الترطيب: يبدأ المتصفح من تلك الذاكرة ولا يرسل طلبًا مكررًا."
+    },
+    "activityTitle": "النشاط الأخير",
+    "activityText": "مفاتيح الاستعلام والحالة مشتركة بين تطبيقات Vite وموقع Next.js هذا.",
+    "permissionsTitle": "الصلاحيات الفعّالة",
+    "permissionsText": "يتحقق الخادم من <code>admin.list</code> قبل عرض هذه الصفحة:"
+  },
+  "table": {
+    "title": "جدول البيانات (useDataTable)",
+    "subtitle": "TanStack Table وTanStack Query مع ترقيم وفرز وبحث من الخادم ودعم RTL.",
+    "cardTitle": "جدول المستخدمين التفاعلي",
+    "search": "ابحث بالاسم أو البريد أو الدور...",
+    "role": "الدور",
+    "allRoles": "كل الأدوار",
+    "clear": "مسح عوامل التصفية",
+    "total": "إجمالي العناصر: {count}",
+    "loading": "جارٍ تحميل البيانات...",
+    "synced": "متزامن",
+    "refresh": "تحديث",
+    "columns": {
+      "id": "المعرّف",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "role": "الدور",
+      "status": "الحالة"
+    }
+  },
+  "ssg": {
+    "title": "التوليد الثابت للموقع (SSG)",
+    "badge": "مولَّد مسبقًا (ثابت)",
+    "config": "يُضبط في الصفحة بـ <code>export const dynamic = 'force-static''</code>.",
+    "snapshotTitle": "لقطة وقت البناء",
+    "generatedAt": "وقت التوليد",
+    "note": "هذا الوقت مدمج في HTML الثابت عند البناء ويبقى ثابتًا بعد التحديث.",
+    "whenTitle": "متى تستخدم SSG",
+    "advantages": {
+      "prerendered": "يُولَّد HTML ثابتًا أثناء <code>next build</code>.",
+      "noServer": "لا عمل على الخادم وقت التشغيل: قدّمه من CDN أو تخزين الكائنات.",
+      "speed": "أسرع وصول لأول بايت وأفضل قابلية للزحف لمحركات البحث."
+    }
+  },
+  "isr": {
+    "title": "التجديد الثابت التدريجي (ISR)",
+    "badge": "مخزَّن: صلاحية 60 ثانية",
+    "config": "يُضبط في الصفحة بـ <code>export const revalidate = 60</code>.",
+    "cacheTitle": "استجابة الخادم المخزّنة",
+    "timestamp": "وقت ذاكرة الخادم",
+    "seed": "الرمز/البذرة",
+    "note": "الطلبات خلال نافذة 60 ثانية تحصل على HTML المخزّن فورًا. بعد انتهائها يبدأ الزائر التالي تجديدًا في الخلفية ويحصل على الصفحة المخزّنة (stale-while-revalidate).",
+    "differsTitle": "كيف يختلف ISR عن SSR وSSG",
+    "ssr": "SSR (ديناميكي): يعرض الخادم عند كل طلب. الأنسب لبيانات المستخدم الفورية، مقابل عمل الخادم والتأخير.",
+    "ssg": "SSG (ثابت): يُولَّد HTML مرة واحدة عند البناء. سرعة لا تُضاهى، لكن تحديث المحتوى يتطلب إعادة النشر.",
+    "isrText": "ISR (الاثنان): سرعة الثابت من الذاكرة مع تحديثات خلفية تلقائية بمؤقت، دون إعادة نشر."
+  },
+  "accessDenied": {
+    "title": "تم رفض الوصول",
+    "description": "ليست لديك صلاحية لفتح هذه الصفحة.",
+    "action": "العودة للرئيسية"
+  },
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "description": "الصفحة التي تبحث عنها غير موجودة.",
+    "action": "العودة للرئيسية"
+  },
+  "error": {
+    "title": "حدث خطأ ما",
+    "description": "حدث خطأ غير متوقع. حاول مرة أخرى.",
+    "action": "حاول مرة أخرى"
+  }
+}

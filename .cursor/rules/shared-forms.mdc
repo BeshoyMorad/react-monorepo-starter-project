@@ -1,0 +1,7 @@
+---
+description: Shared forms. Mirrors .claude/rules/shared/forms.md
+globs: **/*.tsx, **/schemas/**/*.ts, packages/ui/src/form/**
+alwaysApply: false
+---
+
+Read and follow [forms.md](mdc:.claude/rules/shared/forms.md). It is the single source for this rule; do not copy it here.

@@ -1,0 +1,23 @@
+{
+  "extends": "../../packages/tsconfig/next.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "paths": {
+      "@workspace/ui/*": ["../../packages/ui/src/*"],
+      "@workspace/ui": ["../../packages/ui/src/index.ts"],
+      "@workspace/core/*": ["../../packages/core/src/*"],
+      "@workspace/core": ["../../packages/core/src/index.ts"],
+      "@workspace/locales/*": ["../../packages/locales/src/*"],
+      "@workspace/locales": ["../../packages/locales/src/index.ts"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,10 @@
+# Mirrors the read-deny list in .claude/settings.json
+node_modules/
+dist/
+.next/
+.turbo/
+coverage/
+*.min.js
+pnpm-lock.yaml
+.env
+graphify-out/cache/

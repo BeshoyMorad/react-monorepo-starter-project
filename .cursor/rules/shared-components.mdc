@@ -1,0 +1,7 @@
+---
+description: Shared components. Mirrors .claude/rules/shared/components.md
+globs: **/*.tsx
+alwaysApply: false
+---
+
+Read and follow [components.md](mdc:.claude/rules/shared/components.md). It is the single source for this rule; do not copy it here.

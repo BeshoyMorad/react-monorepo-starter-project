@@ -1,0 +1,126 @@
+{
+  "siteName": "@workspace/website",
+  "hero": {
+    "badge": "Next.js + TanStack Query + Tailwind v4",
+    "title": "Universal React Monorepo Website",
+    "subtitle": "High-performance SSR, SSG and ISR sharing core logic, permissions and UI components with the other apps.",
+    "ctaDashboard": "Interactive TanStack Query",
+    "cloneLabel": "Clone starter:"
+  },
+  "stats": {
+    "packages": "Core Shared Packages",
+    "apps": "SPA Apps & Tenants",
+    "ssr": "SSR Performance",
+    "types": "Type Coverage",
+    "typesValue": "Strict"
+  },
+  "features": {
+    "title": "Architecture Highlights",
+    "subtitle": "Built on enterprise best practices",
+    "ssr": {
+      "title": "Hybrid Rendering",
+      "description": "Dynamic SSR, build-time SSG prerendering and ISR stale-while-revalidate caching."
+    },
+    "hydration": {
+      "title": "Zero-Waterfall SSR Hydration",
+      "description": "TanStack Query prefetching on the server, seamless dehydration and hydration with no duplicated requests."
+    },
+    "permissions": {
+      "title": "Framework-Agnostic Guards",
+      "description": "One shared permission engine powers the Next.js server guards and the React Router loaders."
+    }
+  },
+  "dashboard": {
+    "title": "TanStack Query",
+    "subtitle": "Shared query options with zero-waterfall SSR hydration.",
+    "loading": "Loading",
+    "hydrated": "Hydrated from SSR",
+    "refetching": "Refetching...",
+    "refetch": "Refetch Query",
+    "tabs": {
+      "profile": "User Profile",
+      "activity": "Activity Log",
+      "permissions": "Permissions"
+    },
+    "resultTitle": "SSR Hydrated TanStack Query Result",
+    "field": "Field",
+    "value": "Value",
+    "id": "ID",
+    "name": "Name",
+    "email": "Email",
+    "user": "User #{id}",
+    "howTitle": "How SSR Hydration Works Here",
+    "how": {
+      "factory": "Shared factory: <code>userQueryOptions(id)</code> builds the query, on the server and in the browser.",
+      "client": "Per-request client: the server component creates a new QueryClient for every request.",
+      "dehydration": "Dehydration: the prefetched cache is serialized into the HTML by <code>HydrationBoundary</code>.",
+      "hydration": "Hydration: the browser starts from that cache and sends no duplicate request."
+    },
+    "activityTitle": "Recent Activity",
+    "activityText": "Query keys and state are shared across the Vite SPAs and this Next.js site.",
+    "permissionsTitle": "Active Permissions",
+    "permissionsText": "The server checks <code>admin.list</code> before it renders this page:"
+  },
+  "table": {
+    "title": "Data Table (useDataTable)",
+    "subtitle": "TanStack Table and TanStack Query with server pagination, sorting, search and RTL support.",
+    "cardTitle": "Interactive Users Table",
+    "search": "Search name, email or role...",
+    "role": "Role",
+    "allRoles": "All Roles",
+    "clear": "Clear Filters",
+    "total": "Total items: {count}",
+    "loading": "Loading Data...",
+    "synced": "Synchronized",
+    "refresh": "Refresh",
+    "columns": {
+      "id": "ID",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status"
+    }
+  },
+  "ssg": {
+    "title": "Static Site Generation (SSG)",
+    "badge": "Prerendered (Static)",
+    "config": "Configured in the page with <code>export const dynamic = 'force-static''</code>.",
+    "snapshotTitle": "Build-time Snapshot",
+    "generatedAt": "Generation Timestamp",
+    "note": "This timestamp is baked into the static HTML at build time and stays fixed across refreshes.",
+    "whenTitle": "When to use SSG",
+    "advantages": {
+      "prerendered": "Pre-rendered to static HTML during <code>next build</code>.",
+      "noServer": "No server work at runtime: serve it from a CDN edge or object storage.",
+      "speed": "Instant time to first byte and maximum SEO crawlability."
+    }
+  },
+  "isr": {
+    "title": "Incremental Static Regeneration (ISR)",
+    "badge": "Cached: 60s TTL",
+    "config": "Configured in the page with <code>export const revalidate = 60</code>.",
+    "cacheTitle": "Cached Server Response",
+    "timestamp": "Server Cache Timestamp",
+    "seed": "Token/Seed",
+    "note": "Requests within the 60s window get the cached HTML instantly. After it expires, the next visitor triggers a background regeneration while still getting the cached page (stale-while-revalidate).",
+    "differsTitle": "How ISR Differs from SSR and SSG",
+    "ssr": "SSR (dynamic): the server renders on every request. Best for user-specific, real-time data, at the cost of server work and latency.",
+    "ssg": "SSG (static): HTML is generated once at build time. Unbeatable speed, but updating content means redeploying.",
+    "isrText": "ISR (both): static speed from the cache plus automatic background refreshes on a timer, with no redeploy."
+  },
+  "accessDenied": {
+    "title": "Access Denied",
+    "description": "You do not have permission to open this page.",
+    "action": "Back to home"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist.",
+    "action": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try again.",
+    "action": "Try again"
+  }
+}

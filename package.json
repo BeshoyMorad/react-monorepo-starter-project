@@ -1,0 +1,49 @@
+{
+  "name": "react-monorepo-starter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@12.15.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{js,ts,tsx,json,css,mjs}\"",
+    "type-check": "turbo run type-check",
+    "test:unit": "turbo run test:unit",
+    "install:all": "pnpm install",
+    "dev:base": "pnpm --filter @workspace/base-template dev",
+    "build:base": "pnpm --filter @workspace/base-template build",
+    "dev:domain": "pnpm --filter @workspace/domain-driven dev",
+    "build:domain": "pnpm --filter @workspace/domain-driven build",
+    "dev:website": "pnpm --filter @workspace/website dev",
+    "build:website": "pnpm --filter @workspace/website build",
+    "tenant:add": "node scripts/add-tenant.js",
+    "tenant:remove": "node scripts/remove-tenant.js",
+    "verify": "node scripts/verify.mjs",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@workspace/eslint-config": "workspace:*",
+    "@workspace/tsconfig": "workspace:*",
+    "eslint": "^10.16.0",
+    "husky": "^9.1.7",
+    "jiti": "^2.7.0",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5",
+    "turbo": "^2.4.4",
+    "typescript": "~6.0.3"
+  },
+  "lint-staged": {
+    "*.{js,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,css}": [
+      "prettier --write"
+    ]
+  }
+}

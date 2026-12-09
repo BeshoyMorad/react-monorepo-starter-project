@@ -1,0 +1,12 @@
+{
+  "portal": "بوابة Admin",
+  "workspace": "مساحة عمل Admin",
+  "dashboard": "لوحة Admin",
+  "welcome": "مرحبًا بك في نطاق admin المعزول. العناصر النشطة: {count}",
+  "cards": {
+    "domain": "النطاق",
+    "boundary": "الحدود",
+    "boundaryValue": "مسار محمي",
+    "chunk": "الحزمة"
+  }
+}

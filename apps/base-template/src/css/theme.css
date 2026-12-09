@@ -1,0 +1,8 @@
+/* Base Template Theme: this app's brand tokens, on top of the shared design system. */
+@theme {
+  --color-primary: #04a8df;
+}
+
+:root {
+  --color-primary: #04a8df;
+}

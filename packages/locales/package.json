@@ -1,0 +1,30 @@
+{
+  "name": "@workspace/locales",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/config.ts",
+    "./common/en.json": "./src/common/en.json",
+    "./common/ar.json": "./src/common/ar.json",
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.23"
+  },
+  "peerDependencies": {
+    "i18next": ">=25.0.0"
+  },
+  "devDependencies": {
+    "@workspace/tsconfig": "workspace:*",
+    "i18next": "^27.2.10",
+    "typescript": "~6.0.3"
+  }
+}

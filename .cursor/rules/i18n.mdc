@@ -1,0 +1,7 @@
+---
+description: i18n. Mirrors .claude/rules/i18n.md
+globs: apps/*/src/locales/**, apps/domain-driven/src/domains/*/locales/**, apps/website/src/messages/**, apps/website/src/i18n/**, packages/locales/**, apps/*/src/**/*.tsx
+alwaysApply: false
+---
+
+Read and follow [i18n.md](mdc:.claude/rules/i18n.md). It is the single source for this rule; do not copy it here.

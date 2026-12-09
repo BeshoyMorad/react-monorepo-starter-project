@@ -1,0 +1,7 @@
+---
+description: Shared tables and lists. Mirrors .claude/rules/shared/tables.md
+globs: **/*.tsx, **/hooks/**/*.ts, **/api/**/*.ts
+alwaysApply: false
+---
+
+Read and follow [tables.md](mdc:.claude/rules/shared/tables.md). It is the single source for this rule; do not copy it here.

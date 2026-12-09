@@ -1,0 +1,12 @@
+{
+  "portal": "بوابة Supplier",
+  "workspace": "مساحة عمل Supplier",
+  "dashboard": "لوحة Supplier",
+  "welcome": "مرحبًا بك في نطاق supplier المعزول. العناصر النشطة: {count}",
+  "cards": {
+    "domain": "النطاق",
+    "boundary": "الحدود",
+    "boundaryValue": "مسار محمي",
+    "chunk": "الحزمة"
+  }
+}
