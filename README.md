@@ -24,7 +24,7 @@ Teams use it to scaffold, build and deploy several branded apps that share busin
 ├── scripts/
 │   ├── add-tenant.js         # Scaffold a tenant from one of the three apps
 │   ├── remove-tenant.js      # Remove a tenant
-│   └── verify.mjs            # Format, lint and type-check in one go
+│   └── verify.mjs            # Format check, lint, type-check, build, audit and scan
 │
 ├── .claude/ .cursor/ .gemini/ .codex/ + AGENTS.md   # Rules, skills and hooks for AI coding assistants
 ├── pnpm-workspace.yaml       # Workspace definition
@@ -64,8 +64,19 @@ pnpm dev:website    # http://localhost:3005
 | `pnpm lint` / `pnpm lint:fix` | ESLint (`lint:fix` runs from the root) |
 | `pnpm test:unit -- --run` | Vitest in `core`, `ui`, `base-template` and `domain-driven` |
 | `pnpm format` | Prettier |
-| `pnpm verify` | Format, lint with fixes and type-check in one go |
+| `pnpm verify` | Read-only gate: Prettier check, ESLint, type-check, build, `pnpm audit` (high and critical) and a trivy scan. One line per step, exit 1 if any failed. `--fix` formats and fixes lint first, `--fast` skips build, audit and scan, `--only lint,build` picks steps |
+| `pnpm audit:deps` / `pnpm scan` | `pnpm audit --audit-level high`, trivy (HIGH and CRITICAL vulnerabilities and secrets) |
+| `pnpm analyze:<app>` | Bundle treemap of one app: `base`, `domain` (opens `stats.html`) or `website` (`next experimental-analyze`) |
 | `pnpm --filter @workspace/<name> <script>` | Run any script of one project |
+
+### Checks and git hooks
+
+`pnpm install` turns on the git hooks (husky):
+
+- **pre-commit:** lint-staged on the staged files, then `pnpm type-check` and a trivy secret scan.
+- **pre-push:** `pnpm verify`, then the unit tests (`turbo run test:unit -- --run --passWithNoTests`).
+
+`verify` skips a step it cannot run (offline, trivy not installed, no such script) and lists it as skipped; a skip is not a pass. The scan needs trivy: `brew install trivy`. Bypass the hooks only on purpose, for example `HUSKY=0 git push`.
 
 One spec file: `pnpm --filter @workspace/base-template test:unit --run <file>`. Plain `vitest` starts watch mode.
 
