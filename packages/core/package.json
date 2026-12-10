@@ -24,16 +24,16 @@
     "test:unit": "vitest"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.108.4",
-    "axios": "^1.21.1",
+    "@tanstack/react-query": "^5.108.7",
+    "@workspace/locales": "workspace:*",
+    "axios": "^1.22.0",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.23",
-    "libphonenumber-js": "^1.13.17",
-    "react-hook-form": "^7.92.0",
+    "libphonenumber-js": "^1.13.18",
+    "react-hook-form": "^7.93.0",
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.3",
-    "yup": "^1.7.1",
-    "@workspace/locales": "workspace:*"
+    "yup": "^1.7.1"
   },
   "peerDependencies": {
     "react": "^19.3.1"
@@ -46,14 +46,14 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "@workspace/tsconfig": "workspace:*",
     "jsdom": "^29.1.1",
     "msw": "^2.15.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router": "^8.5.3",
     "typescript": "~6.0.3",
-    "vite": "^8.4.1",
-    "vitest": "^4.1.12",
-    "@workspace/tsconfig": "workspace:*"
+    "vite": "^8.4.2",
+    "vitest": "^4.1.12"
   }
 }

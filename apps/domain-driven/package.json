@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "analyze": "ANALYZE=true vite build",
     "preview": "vite preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
@@ -15,28 +16,28 @@
     "create:domain": "node scripts/create-domain.mjs"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.10",
+    "@hookform/resolvers": "^7.0.12",
     "@lukemorales/query-key-factory": "^1.3.4",
     "@tailwindcss/vite": "^4.3.5",
-    "@tanstack/react-query": "^5.108.4",
-    "axios": "^1.21.1",
-    "helmet": "^8.3.0",
-    "i18next": "^27.2.10",
+    "@tanstack/react-query": "^5.108.7",
+    "@workspace/core": "workspace:*",
+    "@workspace/locales": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "axios": "^1.22.0",
+    "express": "^5.3.0",
+    "helmet": "^8.3.1",
+    "i18next": "^27.2.11",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-hook-form": "^7.92.0",
+    "react-hook-form": "^7.93.0",
     "react-i18next": "^18.0.3",
     "react-router": "^8.5.3",
     "tailwindcss": "^4.3.5",
     "yup": "^1.7.1",
-    "zustand": "^5.1.0",
-    "express": "^5.3.0",
-    "@workspace/core": "workspace:*",
-    "@workspace/locales": "workspace:*",
-    "@workspace/ui": "workspace:*"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@tanstack/react-query-devtools": "^5.108.4",
+    "@tanstack/react-query-devtools": "^5.108.7",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.14",
@@ -48,9 +49,10 @@
     "@workspace/tsconfig": "workspace:*",
     "jsdom": "^29.1.1",
     "msw": "^2.15.0",
+    "rollup-plugin-visualizer": "^7.3.0",
     "sonner": "^2.0.8",
     "typescript": "~6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^4.1.12"
   }
 }

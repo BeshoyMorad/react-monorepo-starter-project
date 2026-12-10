@@ -12,8 +12,10 @@ pnpm workspace + Turborepo. Apps: `base-template` (React 19 SPA, Vite, `src/modu
 - Typecheck all: `pnpm type-check` (Turbo) · Lint all: `pnpm lint` · Format: `pnpm format`
 - Unit (one project, one file): `pnpm --filter @workspace/<name> test:unit --run <file>` where `<name>` is `base-template`, `domain-driven`, `core` or `ui`. `website` and `locales` have no unit tests.
 - Typecheck one project: `pnpm --filter @workspace/<name> type-check` · New domain: `pnpm --filter @workspace/domain-driven create:domain <name>` · Locale types after a new namespace: `pnpm --filter @workspace/<app> locales:types` (base-template, domain-driven)
-- Tenants: `pnpm tenant:add` / `pnpm tenant:remove`. Everything at once: `pnpm verify` (only when asked).
+- Tenants: `pnpm tenant:add` / `pnpm tenant:remove`.
+- `pnpm verify`: format check, lint, type-check, build, dependency audit and trivy scan, all read-only. `--fix` formats and fixes lint first, `--fast` skips build, audit and scan. Also `pnpm audit:deps`, `pnpm scan`.
 - Verify a change with lint on the changed files, typecheck, and the relevant spec only. Never run the full suite unless asked. `pnpm test:unit` alone starts watch mode and hangs, so always pass `--run`.
+- **Done means verified.** Before you report a task finished, run `pnpm verify` once and report each step's result (passed, failed, skipped). Fix failures your change caused; report pre-existing ones instead of fixing them. A skipped step (offline, no trivy) is not a pass: say so.
 
 ## Architecture
 
@@ -85,6 +87,7 @@ Detailed rules live in `.claude/rules/` (`shared/` holds the rules about the sha
 ## Automated checks
 
 - Hooks in `.claude/hooks/` (wired for Claude Code in `.claude/settings.json`, Gemini CLI in `.gemini/settings.json`, Codex in `.codex/hooks.json`, Cursor in `.cursor/hooks.json`): after each edit they run Prettier, RTL / convention / package-boundary / en-ar locale-parity checks, and ESLint on the file. Before edits they block lockfiles, `.env`, `*.generated.ts`, and build output. Before shell commands they block `vitest` without `--run`, force push, `--no-verify`, and `git reset --hard`. Fix what they report before moving on.
+- Git hooks (husky, `.husky/`): `pre-commit` runs lint-staged, type-check and a trivy secret scan; `pre-push` runs `pnpm verify` and the unit tests. Never bypass them (`--no-verify`, `HUSKY=0`): fix what they report.
 - No hooks in your tool? After editing, run `.claude/hooks/post-edit.sh <file>...` yourself and fix what it prints.
 
 ## Skills and subagents
